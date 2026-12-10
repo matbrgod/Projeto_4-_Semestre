@@ -2,7 +2,7 @@
 
 <a href="https://matheus-barroso.itch.io/genedread"> Link da página do Itch.io com a build do jogo</a>.
 
-Jogo 3D de Terror feito como Projeto Final do 4° Semestre do Bacharelado de Jogos Digitais da Puc-SP
+Jogo 3D de Terror feito na Unreal Engine 5 como Projeto Final do 4° Semestre do Bacharelado de Jogos Digitais da Puc-SP
 
 Um jogo de terror sci-fi em que o jogador deve fugir de um complexo de laboratórios, onde enfrenta um inimigo mecanicamente único a cada sala e descobre os segredos e passado de onde se encontra.
 
